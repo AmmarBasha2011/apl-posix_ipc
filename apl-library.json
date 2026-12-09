@@ -1,20 +1,20 @@
 {
-  "name": "posix_ipc",
-  "package": "posix_ipc",
-  "version": "1.0.0",
-  "title": "مكتبة posix_ipc — مكتبة posix_ipc للغة APL للغة APL",
-  "description": "مكتبة posix_ipc للغة APL. كلمات عربية للغة APL تلف حزمة posix_ipc.",
-  "entry": "posix_ipc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "posix_ipc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "posix_ipc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-posix_ipc"
+ "name": "posix_ipc",
+ "package": "posix_ipc",
+ "version": "1.0.0",
+ "title": "مكتبة posix_ipc للغة APL",
+ "description": "مكتبة posix_ipc للغة APL. كلمات عربية للغة APL تلف حزمة posix_ipc.",
+ "entry": "posix_ipc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "posix_ipc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "posix_ipc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-posix_ipc"
 }
