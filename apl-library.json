@@ -3,7 +3,7 @@
  "package": "posix_ipc",
  "version": "1.0.0",
  "title": "مكتبة posix_ipc للغة APL",
- "description": "مكتبة posix_ipc للغة APL. كلمات عربية للغة APL تلف حزمة posix_ipc.",
+ "description": "بدائيات التواصل بين العمليات بأسماء عربية: الإشارات والذاكرة المشتركة والطوابير.",
  "entry": "posix_ipc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
